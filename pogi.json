@@ -1,19 +1,19 @@
 {
-    "version": "0.4.2",
+    "version": "0.4.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nrndev/pogi/releases/download/v0.4.2/pogi_0.4.2_windows_amd64.zip",
+            "url": "https://github.com/nrndev/pogi/releases/download/v0.4.3/pogi_0.4.3_windows_amd64.zip",
             "bin": [
                 "pogi.exe"
             ],
-            "hash": "830fa40e989865c1ee9ace17684fd8ff7b728f4c768faa9c7f5e784c72747384"
+            "hash": "fac301c288ccf02bbe712e69bd76541b9f3f6609086b17f6ac7ae8c33356ea64"
         },
         "arm64": {
-            "url": "https://github.com/nrndev/pogi/releases/download/v0.4.2/pogi_0.4.2_windows_arm64.zip",
+            "url": "https://github.com/nrndev/pogi/releases/download/v0.4.3/pogi_0.4.3_windows_arm64.zip",
             "bin": [
                 "pogi.exe"
             ],
-            "hash": "5e28674a8af2d4e726ac43e466ee558a566bcf85156a7a446eac2a354f9157a1"
+            "hash": "0bdd0a1ebd425f51d1a60290950895af739664e569b10a4e2df48b76c3696a6b"
         }
     },
     "homepage": "https://github.com/nrndev/pogi",
